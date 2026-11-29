@@ -1,0 +1,6 @@
+{
+  "name": "Okkhor Admin & Scholar OS",
+  "description": "Enterprise educational content operations, AI curriculum pipeline, scholar governance, and revenue management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
